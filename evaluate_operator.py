@@ -4,11 +4,12 @@ AMBIGUOUS 는 범주 없이 '넘기는 것이 정답'으로만 본다.
 """
 import csv
 import json
+import os
 import sys
 
 import agent
 
-with (agent.ROOT / "data" / "operator.csv").open(encoding="utf-8-sig", newline="") as f:
+with (agent.ROOT / "data" / os.environ.get("OPERATOR_CSV", "operator.csv")).open(encoding="utf-8-sig", newline="") as f:
     rows = list(csv.DictReader(f))
 
 graph = agent.build()
