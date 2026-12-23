@@ -4,6 +4,7 @@ AMBIGUOUS 는 범주 없이 '넘기는 것이 정답'으로만 본다.
 """
 import csv
 import json
+import sys
 
 import agent
 
@@ -19,7 +20,7 @@ for r in rows:
                     "rule": agent.rule_route(r["text"])[0], "handoff": out["handoff"],
                     "handoff_ok": out["handoff"] == should, "reason": out.get("reason", ""), "output": out["output"]})
 
-path = agent.ROOT / "results" / "operator.json"
+path = agent.ROOT / "results" / (sys.argv[1] if len(sys.argv) > 1 else "operator.json")
 path.write_text(json.dumps(results, ensure_ascii=False, indent=1), encoding="utf-8")
 
 graded = [r for r in results if r["label"] != "AMBIGUOUS"]
