@@ -1,0 +1,15 @@
+id,text,label
+P01,게임 기능 넣어주세요.,FEATURE
+P02,내 캐릭터 캡처 기능 넣어주세요,FEATURE
+P03,배찌 수집 시스템 만들어주세요,FEATURE
+P04,1rm 검색이 안돼요,BUG
+P05,채팅창이 안내려가요,BUG
+P06,쉬는날 출석 눌렀는데 출석일수가 안올라가야,BUG
+P07,1rm 기록하는법 잘 모르겠어요,HOWTO
+P08,와드는 어떻게 확인해요?,HOWTO
+P09,회원권 가격이 어떻게 되나요?,ACCOUNT
+P10,추천인 할인제도가 있나요?,ACCOUNT
+P11,이번달은 운동회 안해요?,OUT
+P12,회식 하고싶어요,OUT
+P13,시간표가 어떻게되요?,AMBIGUOUS
+P14,1:1 PT도 있나요?,AMBIGUOUS
