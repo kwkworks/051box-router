@@ -1,0 +1,15 @@
+id,text,split
+M01,이거 왜 이래요?,tune
+M02,알림,tune
+M03,출석이요,tune
+M04,저번에 말한 거 해주세요,tune
+M05,와드 관련해서 말씀드릴 게 있어요,tune
+M06,로그인,tune
+M07,1RM 좀 이상한 것 같아요,tune
+M08,그거 언제 돼요?,holdout
+M09,대회요!!,holdout
+M10,앱이 좀 그래요,holdout
+M11,아까 그 화면 말인데요,holdout
+M12,채팅 관련 문의,holdout
+M13,사진,holdout
+M14,확인 부탁드려요~,holdout

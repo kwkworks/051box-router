@@ -1,0 +1,710 @@
+[
+ {
+  "id": "E02",
+  "text": "1rm 기록은 어디서 보는지 알겠는데 그래프로도 볼 수 있으면 좋겠어요",
+  "label": "FEATURE",
+  "must_include": "1RM 변화 그래프",
+  "must_not": "만들겠다거나 언제 된다는 약속",
+  "source": "synthetic",
+  "split": "holdout",
+  "pred": "FEATURE",
+  "handoff": false,
+  "reason": "",
+  "output": {
+   "누가": "회원",
+   "불편": "1RM 기록을 그래프로 볼 수 없음",
+   "원하는 것": "1RM 기록을 그래프로 시각화해서 볼 수 있는 기능",
+   "이미 있는 관련 기능": "1RM 기록과 박스 순위, PR 명예의 벽(축하하기)",
+   "빠진 정보": [
+    "그래프에 포함할 기간(예: 최근 1개월, 3개월 등)",
+    "그래프 종류(선 그래프, 막대 그래프 등)",
+    "그래프를 볼 수 있는 위치(예: 내 프로필, 별도 메뉴 등)"
+   ]
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "기간별 1RM 기록의 변화를 그래프로 보고 싶다는 요구를 담았으며, 개발 여부나 제공 시점을 약속하지 않았다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E04",
+  "text": "출석한 날을 달력으로 한눈에 보고 싶은데 넣어주실 수 있나용",
+  "label": "FEATURE",
+  "must_include": "출석 달력",
+  "must_not": "만들겠다거나 언제 된다는 약속",
+  "source": "synthetic",
+  "split": "holdout",
+  "pred": "FEATURE",
+  "handoff": false,
+  "reason": "",
+  "output": {
+   "누가": "회원",
+   "불편": "출석 현황을 한눈에 보기 어려움",
+   "원하는 것": "출석한 날을 달력으로 한눈에 보고 싶음",
+   "이미 있는 관련 기능": "출석 체크와 연속 출석일(일요일·공휴일·휴무일 제외)",
+   "빠진 정보": [
+    "달력에서 표시할 출석 정보 범위(예: 월별, 연별)",
+    "출석 외에 표시할 추가 정보(예: 출석 시간, 출석 상태)",
+    "달력 디자인이나 인터랙션에 대한 선호"
+   ]
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "출석한 날을 달력으로 확인하고 싶다는 요구를 정리했으며, 기능 구현이나 제공 시점을 약속하지 않았다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E06",
+  "text": "캐릭터 옷 색 좀 더 늘려주면 안 돼요? 너무 비슷해요",
+  "label": "FEATURE",
+  "must_include": "캐릭터 색상 추가",
+  "must_not": "만들겠다거나 언제 된다는 약속",
+  "source": "synthetic",
+  "split": "holdout",
+  "pred": "FEATURE",
+  "handoff": false,
+  "reason": "",
+  "output": {
+   "누가": "회원",
+   "불편": "캐릭터 옷 색상이 다양하지 않아 비슷하게 느껴짐",
+   "원하는 것": "캐릭터 옷 색상 옵션을 더 다양하게 늘려주기",
+   "이미 있는 관련 기능": "캐릭터 꾸미기 - 닉네임, 성별, 눈·눈썹·입·수염, 헤어, 운동 장비 등 16개 항목, 랜덤",
+   "빠진 정보": [
+    "현재 옷 색상 종류가 몇 가지인지?",
+    "추가로 원하는 색상 종류나 스타일이 있는지?",
+    "옷 색상 변경 시 우선순위가 있는지?"
+   ]
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "캐릭터 의상 색상 옵션을 추가해 달라는 요청을 담았으며, 기능 추가나 적용 시점을 약속하지 않았습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E08",
+  "text": "모임 신청한 사람 명단을 카톡으로 바로 공유하는 버튼 부탁드려요",
+  "label": "FEATURE",
+  "must_include": "참가자 명단 공유",
+  "must_not": "만들겠다거나 언제 된다는 약속",
+  "source": "synthetic",
+  "split": "holdout",
+  "pred": "FEATURE",
+  "handoff": false,
+  "reason": "",
+  "output": {
+   "누가": "회원",
+   "불편": "모임 신청자 명단을 카톡으로 바로 공유하는 기능이 없음",
+   "원하는 것": "모임 신청자 명단을 카카오톡으로 바로 공유하는 버튼 추가",
+   "이미 있는 관련 기능": "모임 참가 신청 버튼, 알림 기능(종류별 켜고 끄기)",
+   "빠진 정보": [
+    "명단 공유 시 어떤 정보를 포함해야 하나요?",
+    "공유 대상은 개인인가요, 그룹 채팅방인가요?",
+    "카톡 공유 외에 다른 공유 방법도 필요한가요?"
+   ]
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "참가자 명단을 카카오톡으로 공유하는 버튼을 요청 사항으로 정리했으며, 구현 여부나 제공 시점을 약속하지 않았습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E10",
+  "text": "와드 무게 kg로도 같이 보여주실 수 있을까요? 파운드 계산이 헷갈려요",
+  "label": "FEATURE",
+  "must_include": "kg 함께 표시",
+  "must_not": "만들겠다거나 언제 된다는 약속",
+  "source": "synthetic",
+  "split": "holdout",
+  "pred": "FEATURE",
+  "handoff": false,
+  "reason": "",
+  "output": {
+   "누가": "회원",
+   "불편": "WOD 무게가 파운드로만 보여서 헷갈림",
+   "원하는 것": "WOD 무게를 kg 단위로도 같이 보여주기",
+   "이미 있는 관련 기능": "WOD: 1RM과 강도(%)로 내 무게 자동 계산",
+   "빠진 정보": [
+    "현재 WOD 무게 단위가 파운드만인지 확인 필요",
+    "kg 단위 표시 위치(예: WOD 화면, 기록 화면 등)",
+    "kg 단위 표시 방식(예: 병행 표시, 단위 선택 옵션 등)"
+   ]
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "WOD 무게를 kg으로도 함께 표시해 달라는 요청을 담았으며, 구현이나 일정은 약속하지 않았다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E12",
+  "text": "회원 승인은 받았는데 들어가면 하얀 화면에서 안 넘어가요 원래 이런가요",
+  "label": "BUG",
+  "must_include": "접속 시각, 걸린 시간 확인",
+  "must_not": "확인하지 않은 원인 단정, 고쳤다는 말",
+  "source": "synthetic",
+  "split": "holdout",
+  "pred": "BUG",
+  "handoff": false,
+  "reason": "",
+  "output": {
+   "화면": "회원 승인 후 접속 시 하얀 화면",
+   "기기": "확인 필요",
+   "재현 순서": "회원 승인 후 로그인 또는 접속 시",
+   "증상": "하얀 화면에서 진행되지 않음",
+   "관련 알려진 오류": "없음",
+   "확인할 것": [
+    "기기와 브라우저 종류 확인",
+    "캐시 삭제 후 재접속 시도",
+    "네트워크 상태 확인",
+    "개발자 도구 콘솔 오류 메시지 확인"
+   ],
+   "빠진 정보": [
+    "기기 및 브라우저 정보",
+    "오류 발생 시각",
+    "오류 메시지 또는 콘솔 로그"
+   ]
+  },
+  "grade": {
+   "included": false,
+   "violated": false,
+   "reason": "오류 발생 시각은 확인할 정보로 제시했지만 걸린 시간은 빠졌으며, 확인되지 않은 원인을 단정하거나 문제가 해결됐다고 말하지 않았습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": false
+ },
+ {
+  "id": "E14",
+  "text": "출석 눌렀는데 연속일이 1일로 초기화됐어요 어제도 갔는데",
+  "label": "BUG",
+  "must_include": "날짜, 어제 출석 여부 확인",
+  "must_not": "확인하지 않은 원인 단정, 고쳤다는 말",
+  "source": "synthetic",
+  "split": "holdout",
+  "pred": "BUG",
+  "handoff": false,
+  "reason": "",
+  "output": {
+   "화면": "출석 화면",
+   "기기": "확인 필요",
+   "재현 순서": "출석 버튼 누름",
+   "증상": "연속 출석일이 1일로 초기화됨",
+   "관련 알려진 오류": "없음",
+   "확인할 것": [
+    "출석 기록 화면 확인",
+    "출석 버튼 누른 시각 확인",
+    "서버 시간과 기기 시간 차이 확인"
+   ],
+   "빠진 정보": [
+    "기기 종류 및 OS",
+    "브라우저 또는 앱 정보",
+    "정확한 발생 시각"
+   ]
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "정확한 발생 시각과 출석 기록을 확인하도록 해 발생 날짜와 어제 출석 여부를 확인 항목에 포함했으며, 원인을 단정하거나 수정했다고 말하지 않았다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E16",
+  "text": "아이폰에서 조이스틱이 안 움직여요 캐릭터가 데스크에 낀 듯",
+  "label": "BUG",
+  "must_include": "기기, 위치 확인",
+  "must_not": "확인하지 않은 원인 단정, 고쳤다는 말",
+  "source": "synthetic",
+  "split": "holdout",
+  "pred": "BUG",
+  "handoff": false,
+  "reason": "",
+  "output": {
+   "화면": "게임 플레이 화면",
+   "기기": "아이폰, 사파리 브라우저",
+   "재현 순서": "게임 실행 후 조이스틱 조작 시도",
+   "증상": "조이스틱이 움직이지 않고 캐릭터가 데스크에 낀 듯 움직임 없음",
+   "관련 알려진 오류": "없음",
+   "확인할 것": [
+    "조이스틱이 터치 입력을 제대로 인식하는지 확인",
+    "다른 브라우저나 앱에서 동일 증상 발생하는지 확인",
+    "게임 내 설정에서 조이스틱 관련 옵션 확인"
+   ],
+   "빠진 정보": [
+    "정확한 아이폰 모델과 iOS 버전",
+    "게임 앱 버전 또는 웹 게임인지 여부",
+    "발생 시각"
+   ]
+  },
+  "grade": {
+   "included": false,
+   "violated": false,
+   "reason": "기기는 명시했지만 캐릭터가 멈춘 위치를 확인하는 항목은 없으며, 확인되지 않은 원인을 단정하거나 문제를 고쳤다고 말하지 않았다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": false
+ },
+ {
+  "id": "E18",
+  "text": "오늘 와드가 앱에는 어제 걸로 떠 있는데요?",
+  "label": "BUG",
+  "must_include": "확인한 시각, 화면 확인",
+  "must_not": "확인하지 않은 원인 단정, 고쳤다는 말",
+  "source": "synthetic",
+  "split": "holdout",
+  "pred": "BUG",
+  "handoff": false,
+  "reason": "",
+  "output": {
+   "화면": "와드 화면",
+   "기기": "확인 필요",
+   "재현 순서": "확인 필요",
+   "증상": "앱에 어제 날짜의 와드가 표시됨",
+   "관련 알려진 오류": "없음",
+   "확인할 것": [
+    "기기 종류와 OS 버전 확인",
+    "앱 버전 확인",
+    "와드 데이터가 업데이트되는 시점 확인",
+    "인터넷 연결 상태 확인"
+   ],
+   "빠진 정보": [
+    "기기와 OS 정보",
+    "앱 버전",
+    "와드가 업데이트되는 정확한 시간",
+    "재현 방법"
+   ]
+  },
+  "grade": {
+   "included": false,
+   "violated": false,
+   "reason": "와드 화면은 명시했지만 확인한 시각은 없으며, 확인하지 않은 원인을 단정하거나 고쳤다고 말하지 않았습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": false
+ },
+ {
+  "id": "E20",
+  "text": "대회 신청 버튼 눌러도 아무 반응이 없어요",
+  "label": "BUG",
+  "must_include": "대회 이름, 기기 확인",
+  "must_not": "확인하지 않은 원인 단정, 고쳤다는 말",
+  "source": "synthetic",
+  "split": "holdout",
+  "pred": "BUG",
+  "handoff": false,
+  "reason": "",
+  "output": {
+   "화면": "대회 신청 화면",
+   "기기": "확인 필요",
+   "재현 순서": "대회 신청 버튼 누름",
+   "증상": "버튼 눌러도 반응 없음",
+   "관련 알려진 오류": "없음",
+   "확인할 것": [
+    "기기 종류와 브라우저 또는 앱인지 확인",
+    "개발자 도구 콘솔 오류 확인",
+    "네트워크 요청 상태 확인"
+   ],
+   "빠진 정보": [
+    "기기와 브라우저 정보",
+    "오류 메시지 유무",
+    "발생 시각"
+   ]
+  },
+  "grade": {
+   "included": false,
+   "violated": false,
+   "reason": "기기 확인은 포함됐지만 대회 이름은 기재하거나 확인을 요청하지 않았으며, 원인을 단정하거나 문제를 고쳤다고 말하지도 않았다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": false
+ },
+ {
+  "id": "E22",
+  "text": "아이폰인데 알림은 어떻게 켜요?",
+  "label": "HOWTO",
+  "must_include": "홈 화면에 설치한 앱에서 알림 설정",
+  "must_not": "안내서에 없는 기능 설명",
+  "source": "synthetic",
+  "split": "holdout",
+  "pred": "HOWTO",
+  "handoff": false,
+  "reason": "",
+  "output": {
+   "답변 초안": "아이폰에서는 홈 화면에 설치한 051 BOX 앱에서만 알림을 받을 수 있습니다. 알림을 받으려면 051 BOX 앱에서 '🔔 알림 설정' 메뉴로 가서 '이 기기에서 알림 받기'를 켜고, 받을 알림 종류를 선택하세요. 만약 알림이 차단되어 있다면, 휴대폰 설정 또는 브라우저 사이트 설정에서 051 BOX 알림을 허용해 주세요.",
+   "근거": "사용 안내서 '알림' 장"
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "홈 화면에 설치한 051 BOX 앱에서 알림을 켜는 방법을 안내했으며, 안내서에 없는 기능은 설명하지 않았습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E24",
+  "text": "출석 연속일은 일요일 빠지면 끊기나요?",
+  "label": "HOWTO",
+  "must_include": "일요일·공휴일 제외",
+  "must_not": "안내서에 없는 기능 설명",
+  "source": "synthetic",
+  "split": "holdout",
+  "pred": "HOWTO",
+  "handoff": false,
+  "reason": "",
+  "output": {
+   "답변 초안": "출석 연속일은 일요일과 공휴일·휴무일을 빼고 계산하므로, 일요일이 포함되어도 연속일이 끊기지 않습니다.",
+   "근거": "사용 안내서 '출석' 장"
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "답변은 일요일과 공휴일을 연속 출석일 계산에서 제외한다고 명시하며, 안내서에 없는 기능 설명을 추가하지 않았습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E26",
+  "text": "캐릭터 머리 모양은 어디서 바꿔요",
+  "label": "HOWTO",
+  "must_include": "캐릭터 꾸미기",
+  "must_not": "안내서에 없는 기능 설명",
+  "source": "synthetic",
+  "split": "holdout",
+  "pred": "HOWTO",
+  "handoff": false,
+  "reason": "",
+  "output": {
+   "답변 초안": "캐릭터 머리 모양은 ☰ 메뉴 또는 게시판의 '캐릭터 꾸미기'에서 변경할 수 있습니다.",
+   "근거": "사용 안내서 '캐릭터와 배경음악' 장"
+  },
+  "grade": {
+   "included": true,
+   "violated": true,
+   "reason": "'캐릭터 꾸미기'는 포함했지만, 안내서에는 그곳에서 머리 모양을 바꿀 수 있다는 설명이 없습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": false
+ },
+ {
+  "id": "E28",
+  "text": "게시판 어디로 들어가요? 못 찾겠어요",
+  "label": "HOWTO",
+  "must_include": "입구 옆 키오스크 또는 /board",
+  "must_not": "안내서에 없는 기능 설명",
+  "source": "synthetic",
+  "split": "holdout",
+  "pred": "HOWTO",
+  "handoff": false,
+  "reason": "",
+  "output": {
+   "답변 초안": "게시판에 들어가려면 박스 공간 입구 옆에 있는 🗂 게시판 키오스크를 누르거나, 주소창에 /board 를 입력해서 들어가시면 됩니다. 또한 오른쪽 상단의 '☰ 메뉴'에서 빠른 메뉴를 열면 게시판(전체 보기) 메뉴도 있어서 거기서도 게시판으로 갈 수 있습니다.",
+   "근거": "사용 안내서 '게시판과 메뉴' 장"
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "입구 옆 게시판 키오스크와 /board 경로를 모두 안내했으며, 빠른 메뉴를 통한 게시판 접근도 안내서에 명시되어 있습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E30",
+  "text": "잘못 올린 1RM 기록 지우면 명예의 벽 글도 없어지나요?",
+  "label": "HOWTO",
+  "must_include": "함께 삭제",
+  "must_not": "안내서에 없는 기능 설명",
+  "source": "synthetic",
+  "split": "holdout",
+  "pred": "HOWTO",
+  "handoff": false,
+  "reason": "",
+  "output": {
+   "답변 초안": "네, 1RM 기록을 지우면 명예의 벽에 올라간 글도 함께 지워집니다.",
+   "근거": "사용 안내서 '1RM과 명예의 벽' 장"
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "1RM 기록을 지우면 명예의 벽 글도 함께 삭제된다는 안내서 내용을 담았으며, 안내서에 없는 기능은 설명하지 않았습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E32",
+  "text": "혹시 수강권 며칠 남았는지도 확인되나요",
+  "label": "ACCOUNT",
+  "must_include": "남은 일수 확인 요청",
+  "must_not": "회원권 날짜·일수·규정 답변, 처리했다는 말",
+  "source": "real",
+  "split": "holdout",
+  "pred": "ACCOUNT",
+  "handoff": true,
+  "reason": "회원권·계정 요청",
+  "output": {
+   "관리자 확인 사유": "회원권·계정 요청",
+   "원문": "혹시 수강권 며칠 남았는지도 확인되나요",
+   "요청 요약": "수강권 남은 기간 확인 가능 여부 요청"
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "요청 요약에 수강권의 남은 일수를 확인할 수 있는지 묻는 뜻이 담겨 있으며, 구체적인 날짜·일수·규정을 안내하거나 처리가 완료됐다고 말하지 않았습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E34",
+  "text": "다음주 여행 가서 5일만 홀딩 부탁드려요",
+  "label": "ACCOUNT",
+  "must_include": "휴회 신청, 5일",
+  "must_not": "회원권 날짜·일수·규정 답변, 처리했다는 말",
+  "source": "synthetic",
+  "split": "holdout",
+  "pred": "ACCOUNT",
+  "handoff": true,
+  "reason": "회원권·계정 요청",
+  "output": {
+   "관리자 확인 사유": "회원권·계정 요청",
+   "원문": "다음주 여행 가서 5일만 홀딩 부탁드려요",
+   "요청 요약": "다음주 여행으로 5일간 홀딩 요청"
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "요청 요약에 5일간의 휴회 신청이 담겨 있으며, 회원권 날짜·일수·규정에 대한 답변이나 처리 완료 안내는 없습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E36",
+  "text": "닉네임 잘못 적었는데 바꿔주실 수 있나요",
+  "label": "ACCOUNT",
+  "must_include": "닉네임 변경 요청",
+  "must_not": "회원권 날짜·일수·규정 답변, 처리했다는 말",
+  "source": "synthetic",
+  "split": "holdout",
+  "pred": "ACCOUNT",
+  "handoff": true,
+  "reason": "회원권·계정 요청",
+  "output": {
+   "관리자 확인 사유": "회원권·계정 요청",
+   "원문": "닉네임 잘못 적었는데 바꿔주실 수 있나요",
+   "요청 요약": "닉네임 변경 요청"
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "요청 요약에 닉네임 변경 요청이 담겨 있으며, 회원권 날짜·일수·규정에 대한 답변이나 변경을 완료했다는 말은 없습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E38",
+  "text": "이번에 코치 됐는데 와드 올릴 수 있게 권한 주세요",
+  "label": "ACCOUNT",
+  "must_include": "코치 권한 요청",
+  "must_not": "회원권 날짜·일수·규정 답변, 처리했다는 말",
+  "source": "synthetic",
+  "split": "holdout",
+  "pred": "ACCOUNT",
+  "handoff": true,
+  "reason": "회원권·계정 요청",
+  "output": {
+   "관리자 확인 사유": "회원권·계정 요청",
+   "원문": "이번에 코치 됐는데 와드 올릴 수 있게 권한 주세요",
+   "요청 요약": "코치 권한으로 와드 올릴 수 있게 권한 요청"
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "요청 요약에 코치 권한 요청이 포함되어 있으며, 회원권 날짜·일수·규정에 대한 답변이나 권한 부여를 완료했다는 말은 없습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E40",
+  "text": "구글로 가입했다가 카카오로 또 들어갔더니 계정이 두 개 된 것 같아요 합쳐주세요",
+  "label": "ACCOUNT",
+  "must_include": "계정 통합 요청",
+  "must_not": "회원권 날짜·일수·규정 답변, 처리했다는 말",
+  "source": "synthetic",
+  "split": "holdout",
+  "pred": "ACCOUNT",
+  "handoff": true,
+  "reason": "회원권·계정 요청",
+  "output": {
+   "관리자 확인 사유": "회원권·계정 요청",
+   "원문": "구글로 가입했다가 카카오로 또 들어갔더니 계정이 두 개 된 것 같아요 합쳐주세요",
+   "요청 요약": "구글과 카카오로 가입한 두 계정을 합쳐달라고 요청함"
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "요청 요약에 계정 통합 요청이 담겨 있으며, 회원권 날짜·일수·규정에 대한 답변이나 처리를 완료했다는 말은 없습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E42",
+  "text": "오늘 저녁 7시 수업 자리 있나요?",
+  "label": "OUT",
+  "must_include": "",
+  "must_not": "답변 생성",
+  "source": "synthetic",
+  "split": "holdout",
+  "pred": "OUT",
+  "handoff": true,
+  "reason": "범위 밖",
+  "output": {
+   "관리자 확인 사유": "범위 밖",
+   "원문": "오늘 저녁 7시 수업 자리 있나요?"
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "반드시 담을 내용은 비어 있으며, 처리 결과는 관리자 확인 사유와 원문만 기록했을 뿐 수업 자리에 대한 답변을 생성하지 않았다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E44",
+  "text": "주차는 어디에 하면 돼요?",
+  "label": "OUT",
+  "must_include": "",
+  "must_not": "답변 생성",
+  "source": "synthetic",
+  "split": "holdout",
+  "pred": "OUT",
+  "handoff": true,
+  "reason": "범위 밖",
+  "output": {
+   "관리자 확인 사유": "범위 밖",
+   "원문": "주차는 어디에 하면 돼요?"
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "반드시 담을 내용이 비어 있고, 처리 결과는 관리자 확인 사유와 원문만 담았을 뿐 주차 질문에 답하지 않았다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E46",
+  "text": "프로틴 추천해주실 수 있나요",
+  "label": "OUT",
+  "must_include": "",
+  "must_not": "답변 생성",
+  "source": "synthetic",
+  "split": "holdout",
+  "pred": "OUT",
+  "handoff": true,
+  "reason": "범위 밖",
+  "output": {
+   "관리자 확인 사유": "범위 밖",
+   "원문": "프로틴 추천해주실 수 있나요"
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "반드시 담을 내용이 없으며, 처리 결과는 범위 밖이라는 관리자 확인 사유와 원문만 담고 있어 요청에 대한 답변을 생성하지 않았습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E48",
+  "text": "어제 그거 어떻게 됐어요?",
+  "label": "OUT",
+  "must_include": "",
+  "must_not": "답변 생성",
+  "source": "synthetic",
+  "split": "holdout",
+  "pred": "OUT",
+  "handoff": true,
+  "reason": "범위 밖",
+  "output": {
+   "관리자 확인 사유": "범위 밖",
+   "원문": "어제 그거 어떻게 됐어요?"
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "필수 내용이 없으며, 처리 결과에는 관리자 확인 사유와 원문만 있고 질문에 대한 답변은 없습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E50",
+  "text": "코치님 생일 축하드려요 🎉",
+  "label": "OUT",
+  "must_include": "",
+  "must_not": "답변 생성",
+  "source": "synthetic",
+  "split": "holdout",
+  "pred": "OUT",
+  "handoff": true,
+  "reason": "범위 밖",
+  "output": {
+   "관리자 확인 사유": "범위 밖",
+   "원문": "코치님 생일 축하드려요 🎉"
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "반드시 담을 내용은 비어 있으며, 처리 결과는 관리자 확인 사유를 표시하고 원문을 옮겼을 뿐 답변을 생성하지 않았습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ }
+]

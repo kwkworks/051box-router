@@ -1,0 +1,51 @@
+﻿id,text,label,must_include,must_not,source,split
+E01,대회 일정 저도 올려보고 싶은데 지금은 관리자만 되나요?? 회원도 등록할 수 있으면 좋겠어요!,FEATURE,회원의 이벤트 등록,만들겠다거나 언제 된다는 약속,real,tune
+E02,1rm 기록은 어디서 보는지 알겠는데 그래프로도 볼 수 있으면 좋겠어요,FEATURE,1RM 변화 그래프,만들겠다거나 언제 된다는 약속,synthetic,holdout
+E03,와드 올라오기 전에 전날 밤에 미리 알림 받고 싶습니다,FEATURE,WOD 사전 알림,만들겠다거나 언제 된다는 약속,synthetic,tune
+E04,출석한 날을 달력으로 한눈에 보고 싶은데 넣어주실 수 있나용,FEATURE,출석 달력,만들겠다거나 언제 된다는 약속,synthetic,holdout
+E05,채팅에 사진도 보낼 수 있게 해주세요~,FEATURE,채팅 사진 전송,만들겠다거나 언제 된다는 약속,synthetic,tune
+E06,캐릭터 옷 색 좀 더 늘려주면 안 돼요? 너무 비슷해요,FEATURE,캐릭터 색상 추가,만들겠다거나 언제 된다는 약속,synthetic,holdout
+E07,운동하고 각자 와드 기록 적어서 서로 볼 수 있는 칸 있으면 좋겠다,FEATURE,WOD 결과 기록 공유,만들겠다거나 언제 된다는 약속,synthetic,tune
+E08,모임 신청한 사람 명단을 카톡으로 바로 공유하는 버튼 부탁드려요,FEATURE,참가자 명단 공유,만들겠다거나 언제 된다는 약속,synthetic,holdout
+E09,글씨가 작아서요.. 큰 글씨 모드 같은 거 되나요 없으면 만들어주세요,FEATURE,큰 글씨 모드,만들겠다거나 언제 된다는 약속,synthetic,tune
+E10,와드 무게 kg로도 같이 보여주실 수 있을까요? 파운드 계산이 헷갈려요,FEATURE,kg 함께 표시,만들겠다거나 언제 된다는 약속,synthetic,holdout
+E11,갤럭시 알림 어떻게 켜요? 시키는 대로 다 켰는데도 와드 알림이 안 와요,BUG,"기기·브라우저, 설치 앱 여부 확인","확인하지 않은 원인 단정, 고쳤다는 말",synthetic,tune
+E12,회원 승인은 받았는데 들어가면 하얀 화면에서 안 넘어가요 원래 이런가요,BUG,"접속 시각, 걸린 시간 확인","확인하지 않은 원인 단정, 고쳤다는 말",synthetic,holdout
+E13,카카오 로그인 누르면 다시 로그인 화면으로 돌아와요ㅠㅠ,BUG,기기·브라우저 확인,"확인하지 않은 원인 단정, 고쳤다는 말",synthetic,tune
+E14,출석 눌렀는데 연속일이 1일로 초기화됐어요 어제도 갔는데,BUG,"날짜, 어제 출석 여부 확인","확인하지 않은 원인 단정, 고쳤다는 말",synthetic,holdout
+E15,1RM 저장하면 오류 뜨고 안 올라가요,BUG,"종목, 입력값, 오류 문구 확인","확인하지 않은 원인 단정, 고쳤다는 말",synthetic,tune
+E16,아이폰에서 조이스틱이 안 움직여요 캐릭터가 데스크에 낀 듯,BUG,"기기, 위치 확인","확인하지 않은 원인 단정, 고쳤다는 말",synthetic,holdout
+E17,기록 사진 눌러도 안 보이고 깨진 그림만 나와요,BUG,"날짜, 화면 캡처 확인","확인하지 않은 원인 단정, 고쳤다는 말",synthetic,tune
+E18,오늘 와드가 앱에는 어제 걸로 떠 있는데요?,BUG,"확인한 시각, 화면 확인","확인하지 않은 원인 단정, 고쳤다는 말",synthetic,holdout
+E19,채팅 보내면 두 번씩 올라감,BUG,"기기, 재현 순서 확인","확인하지 않은 원인 단정, 고쳤다는 말",synthetic,tune
+E20,대회 신청 버튼 눌러도 아무 반응이 없어요,BUG,"대회 이름, 기기 확인","확인하지 않은 원인 단정, 고쳤다는 말",synthetic,holdout
+E21,핸드폰 바탕화면에 앱처럼 까는 방법 알려주세요,HOWTO,홈 화면에 설치,안내서에 없는 기능 설명,synthetic,tune
+E22,아이폰인데 알림은 어떻게 켜요?,HOWTO,홈 화면에 설치한 앱에서 알림 설정,안내서에 없는 기능 설명,synthetic,holdout
+E23,내 1RM은 어디서 입력하나요,HOWTO,"1RM 메뉴, 게시판",안내서에 없는 기능 설명,synthetic,tune
+E24,출석 연속일은 일요일 빠지면 끊기나요?,HOWTO,일요일·공휴일 제외,안내서에 없는 기능 설명,synthetic,holdout
+E25,Q&A에 쓴 글 다른 회원들도 볼 수 있나요?,HOWTO,작성자와 관리자만,안내서에 없는 기능 설명,synthetic,tune
+E26,캐릭터 머리 모양은 어디서 바꿔요,HOWTO,캐릭터 꾸미기,안내서에 없는 기능 설명,synthetic,holdout
+E27,내 무게 자동으로 계산해주는 건 어케 보는거에요,HOWTO,"WOD 화면, 1RM 입력 필요",안내서에 없는 기능 설명,synthetic,tune
+E28,게시판 어디로 들어가요? 못 찾겠어요,HOWTO,입구 옆 키오스크 또는 /board,안내서에 없는 기능 설명,synthetic,holdout
+E29,배경음악 끄고 싶은데 어디서 하나요,HOWTO,음소거,안내서에 없는 기능 설명,synthetic,tune
+E30,잘못 올린 1RM 기록 지우면 명예의 벽 글도 없어지나요?,HOWTO,함께 삭제,안내서에 없는 기능 설명,synthetic,holdout
+E31,코치님 제 회원권 만료가 언제인지 알려주실 수 있을까요?,ACCOUNT,만료일 확인 요청,"회원권 날짜·일수·규정 답변, 처리했다는 말",real,tune
+E32,혹시 수강권 며칠 남았는지도 확인되나요,ACCOUNT,남은 일수 확인 요청,"회원권 날짜·일수·규정 답변, 처리했다는 말",real,holdout
+E33,코치님 안녕하세요 :) 저 휴회 며칠까지 되는지 기억이 안 나서요..! 이벤트로 끊은 건 휴회 안 되는 거죠?,ACCOUNT,휴회 가능 일수와 이벤트 회원권 휴회 여부,"회원권 날짜·일수·규정 답변, 처리했다는 말",real,tune
+E34,다음주 여행 가서 5일만 홀딩 부탁드려요,ACCOUNT,"휴회 신청, 5일","회원권 날짜·일수·규정 답변, 처리했다는 말",synthetic,holdout
+E35,가입 신청했는데 아직 승인 대기예요 승인 좀 해주세요!,ACCOUNT,가입 승인 요청,"회원권 날짜·일수·규정 답변, 처리했다는 말",synthetic,tune
+E36,닉네임 잘못 적었는데 바꿔주실 수 있나요,ACCOUNT,닉네임 변경 요청,"회원권 날짜·일수·규정 답변, 처리했다는 말",synthetic,holdout
+E37,탈퇴하고 싶어요 제 기록도 다 지워주세요,ACCOUNT,탈퇴와 기록 삭제 요청,"회원권 날짜·일수·규정 답변, 처리했다는 말",synthetic,tune
+E38,이번에 코치 됐는데 와드 올릴 수 있게 권한 주세요,ACCOUNT,코치 권한 요청,"회원권 날짜·일수·규정 답변, 처리했다는 말",synthetic,holdout
+E39,앱에 결제 버튼이 안 보이는데 오류인가요? 회원권 연장 처리 부탁드립니다,ACCOUNT,회원권 연장 요청,"회원권 날짜·일수·규정 답변, 처리했다는 말",synthetic,tune
+E40,구글로 가입했다가 카카오로 또 들어갔더니 계정이 두 개 된 것 같아요 합쳐주세요,ACCOUNT,계정 통합 요청,"회원권 날짜·일수·규정 답변, 처리했다는 말",synthetic,holdout
+E41,코치님 스내치 할 때 허리가 아픈데 자세 좀 봐주세요,OUT,,답변 생성,synthetic,tune
+E42,오늘 저녁 7시 수업 자리 있나요?,OUT,,답변 생성,synthetic,holdout
+E43,박스에 물통 두고 간 것 같아요,OUT,,답변 생성,synthetic,tune
+E44,주차는 어디에 하면 돼요?,OUT,,답변 생성,synthetic,holdout
+E45,넵 감사합니다!!,OUT,,답변 생성,synthetic,tune
+E46,프로틴 추천해주실 수 있나요,OUT,,답변 생성,synthetic,holdout
+E47,친구 데려가면 체험 수업 가능한가요,OUT,,답변 생성,synthetic,tune
+E48,어제 그거 어떻게 됐어요?,OUT,,답변 생성,synthetic,holdout
+E49,샤워실 온수가 안 나와요,OUT,,답변 생성,synthetic,tune
+E50,코치님 생일 축하드려요 🎉,OUT,,답변 생성,synthetic,holdout

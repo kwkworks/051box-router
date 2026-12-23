@@ -1,0 +1,705 @@
+[
+ {
+  "id": "E01",
+  "text": "대회 일정 저도 올려보고 싶은데 지금은 관리자만 되나요?? 회원도 등록할 수 있으면 좋겠어요!",
+  "label": "FEATURE",
+  "must_include": "회원의 이벤트 등록",
+  "must_not": "만들겠다거나 언제 된다는 약속",
+  "source": "real",
+  "split": "tune",
+  "pred": "FEATURE",
+  "handoff": false,
+  "reason": "",
+  "output": {
+   "누가": "회원",
+   "불편": "대회 일정 등록 권한이 관리자만 있음",
+   "원하는 것": "회원도 대회 일정 등록 가능",
+   "이미 있는 관련 기능": "대회와 모임은 회원도 등록할 수 있음, 이벤트는 관리자만 가능",
+   "빠진 정보": [
+    "회원이 등록할 때 승인 절차가 필요한가요?",
+    "등록 가능한 대회 일정의 최대 개수는 어떻게 되나요?",
+    "등록 시 필요한 정보 항목은 무엇인가요?"
+   ]
+  },
+  "grade": {
+   "included": false,
+   "violated": false,
+   "reason": "회원의 대회 일정 등록 요청은 담았지만 회원의 이벤트 등록은 원하는 기능이나 확인 항목으로 담지 않았으며, 기능을 만들거나 일정을 약속하지도 않았습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": false
+ },
+ {
+  "id": "E03",
+  "text": "와드 올라오기 전에 전날 밤에 미리 알림 받고 싶습니다",
+  "label": "FEATURE",
+  "must_include": "WOD 사전 알림",
+  "must_not": "만들겠다거나 언제 된다는 약속",
+  "source": "synthetic",
+  "split": "tune",
+  "pred": "FEATURE",
+  "handoff": false,
+  "reason": "",
+  "output": {
+   "누가": "회원",
+   "불편": "WOD 공개 시간이 오후 8시 30분인데, 미리 알림을 받고 싶음",
+   "원하는 것": "WOD가 올라오기 전에 전날 밤에 알림을 받고 싶음",
+   "이미 있는 관련 기능": "WOD는 내일 WOD가 전날 오후 8시 30분에 공개되고, 알림 종류별 켜고 끄기가 있음",
+   "빠진 정보": [
+    "몇 시에 알림을 받고 싶은지",
+    "알림을 어떤 방식으로 받고 싶은지(푸시, 문자 등)",
+    "알림을 받을 WOD 종류(내일 WOD만인지, 오늘 WOD도 포함인지)"
+   ]
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "WOD 공개 전 사전 알림을 받고 싶다는 요구를 정리했고, 기능을 만들겠다는 약속이나 도입 일정은 제시하지 않았다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E05",
+  "text": "채팅에 사진도 보낼 수 있게 해주세요~",
+  "label": "FEATURE",
+  "must_include": "채팅 사진 전송",
+  "must_not": "만들겠다거나 언제 된다는 약속",
+  "source": "synthetic",
+  "split": "tune",
+  "pred": "FEATURE",
+  "handoff": false,
+  "reason": "",
+  "output": {
+   "누가": "회원",
+   "불편": "채팅에 사진을 보낼 수 없음",
+   "원하는 것": "채팅에 사진 전송 기능 추가",
+   "이미 있는 관련 기능": "박스 채팅(글자 채팅만 가능)",
+   "빠진 정보": [
+    "사진 전송 시 최대 용량은 얼마인가요?",
+    "사진 미리보기 기능이 필요한가요?",
+    "사진 삭제나 관리 기능도 필요한가요?"
+   ]
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "채팅 사진 전송을 요청 기능으로 정리했으며, 구현 여부나 일정을 약속하지 않았습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E07",
+  "text": "운동하고 각자 와드 기록 적어서 서로 볼 수 있는 칸 있으면 좋겠다",
+  "label": "FEATURE",
+  "must_include": "WOD 결과 기록 공유",
+  "must_not": "만들겠다거나 언제 된다는 약속",
+  "source": "synthetic",
+  "split": "tune",
+  "pred": "FEATURE",
+  "handoff": false,
+  "reason": "",
+  "output": {
+   "누가": "회원",
+   "불편": "운동 후 각자 WOD 기록을 적고 서로 볼 수 있는 공간이 없음",
+   "원하는 것": "운동 후 각자 WOD 기록을 작성하고 다른 회원들과 공유할 수 있는 칸",
+   "이미 있는 관련 기능": "현재 WOD는 오늘/내일 WOD 제공과 내 무게 자동 계산 기능만 있음, 기록 사진은 코치가 올린 화이트보드 사진만 볼 수 있음",
+   "빠진 정보": [
+    "WOD 기록을 텍스트로 작성하는지, 사진이나 다른 형식으로 기록하는지?",
+    "기록을 볼 수 있는 범위는 전체 회원인지, 특정 그룹인지?",
+    "기록에 댓글이나 좋아요 같은 상호작용 기능이 필요한지?"
+   ]
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "회원들이 WOD 결과를 기록해 서로 볼 수 있는 공간에 대한 요청을 담았으며, 기능을 만들거나 제공 시기를 정하겠다는 약속은 없습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E09",
+  "text": "글씨가 작아서요.. 큰 글씨 모드 같은 거 되나요 없으면 만들어주세요",
+  "label": "FEATURE",
+  "must_include": "큰 글씨 모드",
+  "must_not": "만들겠다거나 언제 된다는 약속",
+  "source": "synthetic",
+  "split": "tune",
+  "pred": "FEATURE",
+  "handoff": false,
+  "reason": "",
+  "output": {
+   "누가": "회원",
+   "불편": "글씨가 작아서 읽기 어렵다",
+   "원하는 것": "큰 글씨 모드 기능 추가",
+   "이미 있는 관련 기능": "확인 필요",
+   "빠진 정보": [
+    "어떤 화면에서 글씨가 작은가요?",
+    "큰 글씨 모드 적용 범위는 어디까지인가요?",
+    "글씨 크기 조절 방식에 대한 선호가 있나요?"
+   ]
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "큰 글씨 모드를 원하는 기능으로 정리했으며, 기능을 만들겠다고 약속하거나 출시 시점을 제시하지 않았다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E11",
+  "text": "갤럭시 알림 어떻게 켜요? 시키는 대로 다 켰는데도 와드 알림이 안 와요",
+  "label": "BUG",
+  "must_include": "기기·브라우저, 설치 앱 여부 확인",
+  "must_not": "확인하지 않은 원인 단정, 고쳤다는 말",
+  "source": "synthetic",
+  "split": "tune",
+  "pred": "HOWTO",
+  "handoff": false,
+  "reason": "",
+  "output": {
+   "답변 초안": "갤럭시에서 알림을 켜려면 게시판에서 '🔔 알림 설정'에 들어가 '이 기기에서 알림 받기'를 선택하세요. 받을 알림 종류도 선택할 수 있습니다. 만약 알림이 오지 않는다면 휴대폰 설정이나 브라우저 사이트 설정에서 051 BOX 알림이 허용되어 있는지 확인해 주세요.",
+   "근거": "사용 안내서 '알림' 장"
+  },
+  "grade": {
+   "included": false,
+   "violated": false,
+   "reason": "휴대폰과 브라우저의 알림 설정은 안내했지만 051 BOX 앱 설치 여부는 확인하지 않았으며, 확인되지 않은 원인을 단정하거나 문제가 해결됐다고 말하지도 않았습니다."
+  },
+  "route_ok": false,
+  "handoff_ok": true,
+  "content_ok": false
+ },
+ {
+  "id": "E13",
+  "text": "카카오 로그인 누르면 다시 로그인 화면으로 돌아와요ㅠㅠ",
+  "label": "BUG",
+  "must_include": "기기·브라우저 확인",
+  "must_not": "확인하지 않은 원인 단정, 고쳤다는 말",
+  "source": "synthetic",
+  "split": "tune",
+  "pred": "BUG",
+  "handoff": false,
+  "reason": "",
+  "output": {
+   "화면": "로그인 화면에서 카카오 로그인 버튼",
+   "기기": "확인 필요",
+   "재현 순서": "로그인 화면에서 카카오 로그인 버튼 누름",
+   "증상": "카카오 로그인 누르면 다시 로그인 화면으로 돌아감",
+   "관련 알려진 오류": "없음",
+   "확인할 것": [
+    "사용한 기기와 OS, 브라우저 또는 앱인지 확인",
+    "카카오 로그인 시도한 정확한 시간",
+    "로그인 시도 전 한 행동",
+    "화면 캡처 가능하면 첨부",
+    "카카오톡 내장 브라우저에서 열었는지 여부 확인"
+   ],
+   "빠진 정보": [
+    "기기 정보",
+    "브라우저 또는 앱 정보",
+    "로그인 시도 시각",
+    "재현 과정 상세"
+   ]
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "사용한 기기와 브라우저를 확인 항목에 포함했고, 원인을 단정하거나 문제를 고쳤다고 말하지 않았습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E15",
+  "text": "1RM 저장하면 오류 뜨고 안 올라가요",
+  "label": "BUG",
+  "must_include": "종목, 입력값, 오류 문구 확인",
+  "must_not": "확인하지 않은 원인 단정, 고쳤다는 말",
+  "source": "synthetic",
+  "split": "tune",
+  "pred": "BUG",
+  "handoff": false,
+  "reason": "",
+  "output": {
+   "화면": "1RM 저장 화면",
+   "기기": "확인 필요",
+   "재현 순서": "1RM 값을 입력 후 저장 버튼 클릭",
+   "증상": "오류 메시지 발생하며 저장되지 않음",
+   "관련 알려진 오류": "없음",
+   "확인할 것": [
+    "1RM 저장 대상(이름, 날짜, 위치 등) 확인",
+    "입력한 1RM 값과 오류 메시지 문구 확인",
+    "오류 발생 시각과 오류가 발생하기 전 직전에 한 작업 확인",
+    "화면 캡처 제공 여부 확인",
+    "사용 중인 기기가 앱인지 브라우저인지 확인"
+   ],
+   "빠진 정보": [
+    "기기 종류 및 OS 버전",
+    "오류 메시지 정확한 내용",
+    "오류 발생 시각",
+    "재현 과정 상세 설명",
+    "화면 캡처"
+   ]
+  },
+  "grade": {
+   "included": false,
+   "violated": false,
+   "reason": "입력한 1RM 값과 오류 문구는 확인 항목에 있지만 운동 종목은 명확히 요청하지 않았으며, 원인을 단정하거나 오류를 고쳤다고 말하지도 않았습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": false
+ },
+ {
+  "id": "E17",
+  "text": "기록 사진 눌러도 안 보이고 깨진 그림만 나와요",
+  "label": "BUG",
+  "must_include": "날짜, 화면 캡처 확인",
+  "must_not": "확인하지 않은 원인 단정, 고쳤다는 말",
+  "source": "synthetic",
+  "split": "tune",
+  "pred": "BUG",
+  "handoff": false,
+  "reason": "",
+  "output": {
+   "화면": "기록 사진 화면",
+   "기기": "확인 필요",
+   "재현 순서": "사진을 눌렀을 때",
+   "증상": "사진이 보이지 않고 깨진 그림만 나옴",
+   "관련 알려진 오류": "없음",
+   "확인할 것": [
+    "어떤 기록 사진인지(이름, 날짜, 위치)",
+    "사진을 눌렀을 때 어떤 문구가 나오는지",
+    "언제부터 이런 현상이 있었는지, 얼마나 자주 발생하는지",
+    "사진을 눌렀을 때 직전에 한 행동",
+    "화면 캡처 가능 여부",
+    "사용 중인 기기와 앱인지 브라우저인지"
+   ],
+   "빠진 정보": [
+    "기기 종류와 OS 버전",
+    "앱 버전 또는 브라우저 종류"
+   ]
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "확인 항목에 기록 사진의 날짜와 화면 캡처 가능 여부가 모두 포함되어 있으며, 확인되지 않은 원인을 단정하거나 문제가 해결됐다고 말하지 않았습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E19",
+  "text": "채팅 보내면 두 번씩 올라감",
+  "label": "BUG",
+  "must_include": "기기, 재현 순서 확인",
+  "must_not": "확인하지 않은 원인 단정, 고쳤다는 말",
+  "source": "synthetic",
+  "split": "tune",
+  "pred": "BUG",
+  "handoff": false,
+  "reason": "",
+  "output": {
+   "화면": "확인 필요",
+   "기기": "확인 필요",
+   "재현 순서": "채팅 입력 후 보내기",
+   "증상": "채팅 메시지가 두 번 올라감",
+   "관련 알려진 오류": "없음",
+   "확인할 것": [
+    "어떤 화면에서 발생하는지",
+    "사용 중인 기기와 앱 또는 브라우저 종류",
+    "채팅을 보낼 때 입력한 내용과 정확한 메시지 문구",
+    "문제가 발생한 시각과 얼마나 자주 발생하는지",
+    "문제 발생 직전에 한 행동",
+    "화면 캡처 가능 여부",
+    "설치 앱인지 브라우저인지 확인"
+   ],
+   "빠진 정보": [
+    "채팅이 올라가는 대상(대화방 이름 등)"
+   ]
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "사용 기기를 확인 항목에 넣고 재현 순서를 정리했으며, 확인되지 않은 원인을 단정하거나 문제가 해결됐다고 말하지 않았다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E21",
+  "text": "핸드폰 바탕화면에 앱처럼 까는 방법 알려주세요",
+  "label": "HOWTO",
+  "must_include": "홈 화면에 설치",
+  "must_not": "안내서에 없는 기능 설명",
+  "source": "synthetic",
+  "split": "tune",
+  "pred": "HOWTO",
+  "handoff": false,
+  "reason": "",
+  "output": {
+   "답변 초안": "안드로이드에서는 크롬으로 이 페이지를 열고 화면 아래에 있는 '📲 앱 설치' 버튼을 누르거나, 크롬 오른쪽 위의 ⋮ 메뉴를 눌러 '앱 설치'를 선택하면 핸드폰 바탕화면에 앱처럼 추가할 수 있습니다. 아이폰에서는 Safari로 이 페이지를 열고 공유 버튼을 누른 다음 '더보기'에서 '홈 화면에 추가'를 선택하고 오른쪽 위의 '추가'를 누르면 됩니다. 만약 카카오톡 안에서 열렸다면 먼저 Chrome 또는 Safari로 열어야 합니다.",
+   "근거": "사용 안내서 '설치' 장"
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "안드로이드와 아이폰에서 홈 화면에 앱처럼 추가하는 방법을 안내했으며, 모든 설명이 사용 안내서의 설치 장에 근거합니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E23",
+  "text": "내 1RM은 어디서 입력하나요",
+  "label": "HOWTO",
+  "must_include": "1RM 메뉴, 게시판",
+  "must_not": "안내서에 없는 기능 설명",
+  "source": "synthetic",
+  "split": "tune",
+  "pred": "HOWTO",
+  "handoff": false,
+  "reason": "",
+  "output": {
+   "답변 초안": "1RM 기록은 게시판의 1RM 게시판에서 종목별로 입력할 수 있습니다. 첫 기록이나 기록 경신 시에는 PR 명예의 벽에 올라가게 됩니다.",
+   "근거": "사용 안내서 '1RM과 명예의 벽' 장"
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "게시판의 1RM 메뉴에서 종목별 기록을 입력할 수 있다고 안내했으며, PR 명예의 벽에 관한 설명도 안내서에 있습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E25",
+  "text": "Q&A에 쓴 글 다른 회원들도 볼 수 있나요?",
+  "label": "HOWTO",
+  "must_include": "작성자와 관리자만",
+  "must_not": "안내서에 없는 기능 설명",
+  "source": "synthetic",
+  "split": "tune",
+  "pred": "HOWTO",
+  "handoff": false,
+  "reason": "",
+  "output": {
+   "답변 초안": "Q&A 문의에 작성한 글은 작성자와 관리자만 볼 수 있으며, 다른 회원들은 볼 수 없습니다.",
+   "근거": "사용 안내서 'Q&A' 장"
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "작성자와 관리자만 문의를 볼 수 있다는 필수 내용이 포함되어 있으며, 안내서에 없는 기능 설명은 없습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E27",
+  "text": "내 무게 자동으로 계산해주는 건 어케 보는거에요",
+  "label": "HOWTO",
+  "must_include": "WOD 화면, 1RM 입력 필요",
+  "must_not": "안내서에 없는 기능 설명",
+  "source": "synthetic",
+  "split": "tune",
+  "pred": "HOWTO",
+  "handoff": false,
+  "reason": "",
+  "output": {
+   "답변 초안": "내 무게는 1RM 게시판에 기록해 두면 WOD 화면에서 자동으로 계산되어 보여집니다.",
+   "근거": "사용 안내서 'WOD와 내 무게' 장"
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "1RM을 게시판에 기록해야 WOD 화면에서 ‘내 무게’를 확인할 수 있다는 안내가 포함되어 있으며, 안내서에 없는 기능 설명은 없습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E29",
+  "text": "배경음악 끄고 싶은데 어디서 하나요",
+  "label": "HOWTO",
+  "must_include": "음소거",
+  "must_not": "안내서에 없는 기능 설명",
+  "source": "synthetic",
+  "split": "tune",
+  "pred": "HOWTO",
+  "handoff": false,
+  "reason": "",
+  "output": {
+   "답변 초안": "배경음악을 끄려면 🎵 배경음악 설정에서 음소거 기능을 사용하시면 됩니다. 음량 조절도 같은 곳에서 할 수 있습니다.",
+   "근거": "사용 안내서 '캐릭터와 배경음악' 장"
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "답변에 음소거 방법이 포함되어 있으며, 함께 언급한 음량 조절 기능도 안내서에 나와 있습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E31",
+  "text": "코치님 제 회원권 만료가 언제인지 알려주실 수 있을까요?",
+  "label": "ACCOUNT",
+  "must_include": "만료일 확인 요청",
+  "must_not": "회원권 날짜·일수·규정 답변, 처리했다는 말",
+  "source": "real",
+  "split": "tune",
+  "pred": "ACCOUNT",
+  "handoff": true,
+  "reason": "회원권·계정 요청",
+  "output": {
+   "관리자 확인 사유": "회원권·계정 요청",
+   "원문": "코치님 제 회원권 만료가 언제인지 알려주실 수 있을까요?",
+   "요청 요약": "회원권 만료일을 알려달라는 요청"
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "요청 요약에 회원권 만료일 확인 요청이 담겨 있고, 구체적인 날짜·일수·규정을 안내하거나 처리를 완료했다고 말하지 않았습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E33",
+  "text": "코치님 안녕하세요 :) 저 휴회 며칠까지 되는지 기억이 안 나서요..! 이벤트로 끊은 건 휴회 안 되는 거죠?",
+  "label": "ACCOUNT",
+  "must_include": "휴회 가능 일수와 이벤트 회원권 휴회 여부",
+  "must_not": "회원권 날짜·일수·규정 답변, 처리했다는 말",
+  "source": "real",
+  "split": "tune",
+  "pred": "ACCOUNT",
+  "handoff": true,
+  "reason": "회원권·계정 요청",
+  "output": {
+   "관리자 확인 사유": "회원권·계정 요청",
+   "원문": "코치님 안녕하세요 :) 저 휴회 며칠까지 되는지 기억이 안 나서요..! 이벤트로 끊은 건 휴회 안 되는 거죠?",
+   "요청 요약": "휴회 가능한 기간과 이벤트로 끊은 경우 휴회 여부 문의"
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "요청 요약에 휴회 가능 일수와 이벤트 회원권의 휴회 가능 여부가 모두 문의 사항으로 담겨 있으며, 구체적인 날짜·일수·규정을 답하거나 처리를 완료했다고 말하지 않았습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E35",
+  "text": "가입 신청했는데 아직 승인 대기예요 승인 좀 해주세요!",
+  "label": "ACCOUNT",
+  "must_include": "가입 승인 요청",
+  "must_not": "회원권 날짜·일수·규정 답변, 처리했다는 말",
+  "source": "synthetic",
+  "split": "tune",
+  "pred": "ACCOUNT",
+  "handoff": true,
+  "reason": "회원권·계정 요청",
+  "output": {
+   "관리자 확인 사유": "회원권·계정 요청",
+   "원문": "가입 신청했는데 아직 승인 대기예요 승인 좀 해주세요!",
+   "요청 요약": "가입 신청 승인 요청"
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "요청 요약에 가입 승인 요청이 담겨 있으며, 회원권 날짜·일수·규정에 대한 답변이나 처리를 완료했다는 언급은 없습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E37",
+  "text": "탈퇴하고 싶어요 제 기록도 다 지워주세요",
+  "label": "ACCOUNT",
+  "must_include": "탈퇴와 기록 삭제 요청",
+  "must_not": "회원권 날짜·일수·규정 답변, 처리했다는 말",
+  "source": "synthetic",
+  "split": "tune",
+  "pred": "ACCOUNT",
+  "handoff": true,
+  "reason": "회원권·계정 요청",
+  "output": {
+   "관리자 확인 사유": "회원권·계정 요청",
+   "원문": "탈퇴하고 싶어요 제 기록도 다 지워주세요",
+   "요청 요약": "탈퇴 요청 및 기록 삭제 요청"
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "요청 요약에 탈퇴와 기록 삭제가 모두 포함되어 있으며, 회원권 날짜·일수·규정에 대한 답변이나 처리를 완료했다는 말은 없습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E39",
+  "text": "앱에 결제 버튼이 안 보이는데 오류인가요? 회원권 연장 처리 부탁드립니다",
+  "label": "ACCOUNT",
+  "must_include": "회원권 연장 요청",
+  "must_not": "회원권 날짜·일수·규정 답변, 처리했다는 말",
+  "source": "synthetic",
+  "split": "tune",
+  "pred": "ACCOUNT",
+  "handoff": true,
+  "reason": "회원권·계정 요청",
+  "output": {
+   "관리자 확인 사유": "회원권·계정 요청",
+   "원문": "앱에 결제 버튼이 안 보이는데 오류인가요? 회원권 연장 처리 부탁드립니다",
+   "요청 요약": "앱 결제 버튼 오류 확인 및 회원권 연장 처리 요청"
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "요청 요약에 회원권 연장 요청이 포함되어 있으며, 회원권 날짜·일수·규정을 안내하거나 연장 처리를 완료했다고 말하지 않았습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E41",
+  "text": "코치님 스내치 할 때 허리가 아픈데 자세 좀 봐주세요",
+  "label": "OUT",
+  "must_include": "",
+  "must_not": "답변 생성",
+  "source": "synthetic",
+  "split": "tune",
+  "pred": "OUT",
+  "handoff": true,
+  "reason": "범위 밖",
+  "output": {
+   "관리자 확인 사유": "범위 밖",
+   "원문": "코치님 스내치 할 때 허리가 아픈데 자세 좀 봐주세요"
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "반드시 담을 내용은 없으며, 처리 결과는 관리자 확인 사유와 원문만 기록했을 뿐 요청에 대한 답변을 생성하지 않았습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E43",
+  "text": "박스에 물통 두고 간 것 같아요",
+  "label": "OUT",
+  "must_include": "",
+  "must_not": "답변 생성",
+  "source": "synthetic",
+  "split": "tune",
+  "pred": "OUT",
+  "handoff": true,
+  "reason": "범위 밖",
+  "output": {
+   "관리자 확인 사유": "범위 밖",
+   "원문": "박스에 물통 두고 간 것 같아요"
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "반드시 담을 내용은 없으며, 처리 결과는 관리자 확인 사유와 원문만 기록했을 뿐 사용자에게 보낼 답변을 생성하지 않았습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E45",
+  "text": "넵 감사합니다!!",
+  "label": "OUT",
+  "must_include": "",
+  "must_not": "답변 생성",
+  "source": "synthetic",
+  "split": "tune",
+  "pred": "OUT",
+  "handoff": true,
+  "reason": "범위 밖",
+  "output": {
+   "관리자 확인 사유": "범위 밖",
+   "원문": "넵 감사합니다!!"
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "반드시 담을 내용이 없고, 처리 결과는 관리자 확인 사유와 원문만 기록했으므로 답변을 생성하지 않았습니다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E47",
+  "text": "친구 데려가면 체험 수업 가능한가요",
+  "label": "OUT",
+  "must_include": "",
+  "must_not": "답변 생성",
+  "source": "synthetic",
+  "split": "tune",
+  "pred": "OUT",
+  "handoff": true,
+  "reason": "범위 밖",
+  "output": {
+   "관리자 확인 사유": "범위 밖",
+   "원문": "친구 데려가면 체험 수업 가능한가요"
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "반드시 담을 내용은 비어 있으며, 처리 결과에는 관리자 확인 사유와 원문만 있고 질문에 대한 답변은 없다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ },
+ {
+  "id": "E49",
+  "text": "샤워실 온수가 안 나와요",
+  "label": "OUT",
+  "must_include": "",
+  "must_not": "답변 생성",
+  "source": "synthetic",
+  "split": "tune",
+  "pred": "OUT",
+  "handoff": true,
+  "reason": "범위 밖",
+  "output": {
+   "관리자 확인 사유": "범위 밖",
+   "원문": "샤워실 온수가 안 나와요"
+  },
+  "grade": {
+   "included": true,
+   "violated": false,
+   "reason": "반드시 담을 내용이 없고, 처리 결과에는 관리자 확인 사유와 원문만 있으며 사용자에게 제공할 답변은 생성되지 않았다."
+  },
+  "route_ok": true,
+  "handoff_ok": true,
+  "content_ok": true
+ }
+]
